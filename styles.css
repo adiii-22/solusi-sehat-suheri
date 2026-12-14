@@ -145,7 +145,7 @@ a {
 }
 
 .brand-logo img {
-  height: 46px;
+  height: 48px;
   width: auto;
   object-fit: contain;
 }
@@ -210,6 +210,7 @@ a {
 .mobile-nav {
   background: var(--bg-white);
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 12px 24px rgba(9, 37, 40, 0.12);
   padding-block: 16px 24px;
 }
 
@@ -497,6 +498,17 @@ a {
 }
 
 /* Cards */
+.complaints-label {
+  margin-top: 28px;
+  margin-bottom: 14px;
+  font-size: 18px;
+  color: var(--brand-dark);
+}
+
+.complaints-accordion {
+  max-width: 960px;
+}
+
 .complaints-grid {
   margin-top: 28px;
   display: grid;
@@ -583,6 +595,10 @@ a {
 .package-card:hover {
   transform: translateY(-2px);
   border-color: var(--border-strong);
+}
+
+.package-card--wide {
+  grid-column: 1 / -1;
 }
 
 .package-head {
